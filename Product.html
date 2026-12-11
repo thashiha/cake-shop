@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: beige;
+    }
+    nav{
+        background-color:cadetblue;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:20px 15px;
+    }
+    .logo{
+        font-size: 25px;
+        font-weight: bold;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap:25px;
+    }
+    nav ul li a{
+        font-size: 17px;
+        color: black;
+        text-decoration: none;
+    }
+    nav ul li a:hover{
+        background-color: orange;
+        color:seagreen;
+        padding:10px;
+        border-radius: 10px;
+    }
+    .product-section{
+        background-color: grey;
+        text-align: center;
+        padding:50px 30px;
+    }
+    .product-section h2{
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+    .product-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+        gap:20px;
+    }
+    .product-card{
+        background-color: aliceblue;
+        padding:20px;
+        border-radius: 10px;
+        box-shadow:0 5px 10px red;
+        transition: 0.3s;
+    }
+    .product-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 5px 10px green;
+    }
+    .product-card img{
+        width:100%;
+    }
+    footer{
+        padding:40px 20px;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        gap:30px;
+        flex-wrap: wrap;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    .footer-column h2{
+        margin-bottom: 10px;
+    }
+    .footer-column li{
+        list-style: none;
+        margin-bottom: 5px;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+        margin-bottom: 5px;
+    }
+    .copyright{
+        border-top: 1px solid black;
+        text-align: center;
+        color: red;
+        font-size: 15px;
+    }
+    .copyright p{
+        margin-top: 10px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            My webpage
+        </div>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Product.html">Product</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="Login.html">Login</a></li>
+            <li><a href="Signup.html">Signup</a></li>
+        </ul>
+    </nav>
+    <section class="product-section">
+        <h2>Our Cakes</h2>
+        <div class="product-container">
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAYckHfmfQmLyXQlJS6NcMdhXzSJyqvodoPByu0aC0rQ&s=10" alt="chocolate cake">
+                <h3>Chocolate Cake</h3>
+                <p>Rich and creamy chocolate cake.</p>
+                <h4>₹550</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://www.rozanabakery.in/cdn/shop/files/Strawberry_cake.png?v=1778062069" alt="Strawberry cake">
+                <h3>Strawberry cake</h3>
+                <p>Fresh strawberry cream cake</p>
+                <h4>₹650</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKbN-wboBhbjz5VPof4mBYz7fBzLwsHj0uLUHk3CQMoLwAXv0y-tc_nzU&s=10" alt="Cupcake">
+                <h3>Vanilla cupcake</h3>
+                <p>Soft and sweet vanilla cupcake</p>
+                <h4>₹100</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://cdn.uengage.io/uploads/64261/image-333163-1754067226.jpeg" alt="Brownie">
+                <h3>Chocolate Brownie</h3>
+                <p>Delicious fudge chocolate brownie</p>
+                <h4>₹150</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://assets.winni.in/product/primary/2026/4/109496.jpeg?dpr=2&w=220" alt="Red velvet cake">
+                <h2>Red velvet cake</h2>
+                <p>Red sponge with cream cheese frosting</p>
+                <h4>₹750</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://www.elloras.in/cdn/shop/products/42-min-min_42_11zon.jpg?v=1660808320" alt="Cheesecake">
+                <h2>Blueberry Cheesecake</h2>
+                <p>Creamy cheese with blueberry toppings</p>
+                <h4>₹850</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQgr7bzL_8I2cJyry3CfBTKDn03Gbf4wMmekzZIq598Doe4wcu1lWxbvGU&s=10" alt="Rainbow cake">
+                <h2>Rainbow cake</h2>
+                <p>Colourful layers with vanilla frosting</p>
+                <h4>₹900</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://www.justbake.in/uploads1/pinata-cake-1kg-2609081701.jpg" alt="Pinata cake">
+                <h2>Pinata cake</h2>
+                <p>Chocolate shell with surprise inside</p>
+                <h4>₹1,200</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRowjmBhbI2RpTofqcCGgl3PYnH92NHpDZYsI_qXkXUjAi0-WIf7A0EVBeO&s=10" alt="Carrot cake">
+                <h2>Carrot cake</h2>
+                <p>Carrot,nuts and cream cheese</p>
+                <h4>₹650</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://www.oetker.ca/assets/recipes/assets/0dcacdf7af944d4bb73c9dc0deaa8004/750x910/coconut-cake-one-slice-missing-11.webp" alt="Coconut cake">
+                <h2>Coconut cake</h2>
+                <p>Soft coconut sponge and cream</p>
+                <h4>₹600</h4>
+                <button>Order Now</button>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlrEPp-11D0d70zHmnTojPJf9S2yjL72JPBZHLTL_8Dl9EgG67xBd_pVk&s=10" alt="Rasmalai cake">
+                <h2>Rasmalai cake</h2>
+                <p>Indian rasmalai flavour with cream</p>
+                <h4>₹800</h4>
+                <button>Order Now</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <li>Address:Bangalore,India</li>
+                <li>Phone no:+91 98432 57613</li>
+                <li>Email:sweet Treats@gmail.com</li>
+            </div>
+            <div class="footer-column">
+                <h2>Social links</h2>
+                <li>Instagram</li>
+                <li>FaceBook</li>
+                <li>Youtube</li>
+            </div>
+            <div class="footer-column">
+                <h2>Quick lines</h2>
+                <ul>
+                    <li><a href="Menu">Menu</a></li>
+                    <li><a href="Orders">Orders</a></li>
+                    <li><a href="About us">About us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy, 2026 Sweet Treats cake shop.All right reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

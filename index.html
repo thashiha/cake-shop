@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: beige;
+    }
+    nav{
+        background-color:cadetblue;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:20px 15px;
+    }
+    .logo{
+        font-size: 25px;
+        font-weight: bold;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        gap:25px;
+    }
+    nav ul li a{
+        font-size: 17px;
+        color: black;
+        text-decoration: none;
+    }
+    nav ul li a:hover{
+        background-color: orange;
+        color:seagreen;
+        padding:10px;
+        border-radius: 10px;
+    }
+    .hero{
+        text-align: center;
+        padding:160px;
+        background-color:azure;
+    }
+    .hero h1{
+        font-size: 35px;
+        margin-bottom: 20px;
+    }
+    .hero p{
+        font-size: 23px;
+        margin-bottom: 20px;
+        color: brown;
+    }
+    .hero-container{
+        width:20%;
+        margin-top: 50px;
+        padding:25px;
+        border-radius: 15px;
+        border: 1px solid black;
+        font-size: 20px;
+    }
+    .hero-container:hover{
+        background-color: orange;
+    }
+    footer{
+        padding:40px 20px;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        gap:30px;
+        flex-wrap: wrap;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    .footer-column h2{
+        margin-bottom: 10px;
+    }
+    .footer-column li{
+        list-style: none;
+        margin-bottom: 5px;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+        margin-bottom: 5px;
+    }
+    .copyright{
+        border-top: 1px solid black;
+        text-align: center;
+        color: red;
+        font-size: 15px;
+    }
+    .copyright p{
+        margin-top: 10px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            My webpage
+        </div>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Product.html">Product</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="Login.html">Login</a></li>
+            <li><a href="Signup.html">Signup</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>Welcome to sweet treats</h1>
+        <p>Delicious cakes,cupcakes and desserts especially made for your special moments.</p>
+        <button class="hero-container">Our Cakes</button>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <li>Address:Bangalore,India</li>
+                <li>Phone no:+91 98432 57613</li>
+                <li>Email:Sweet Treats@gmail.com</li>
+            </div>
+            <div class="footer-column">
+                <h2>Social links</h2>
+                <li>Instagram</li>
+                <li>FaceBook</li>
+                <li>Youtube</li>
+            </div>
+            <div class="footer-column">
+                <h2>Quick lines</h2>
+                <ul>
+                    <li><a href="Menu">Menu</a></li>
+                    <li><a href="Orders">Orders</a></li>
+                    <li><a href="About us">About us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy, 2026 Sweet Treats cake shop.All right reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
